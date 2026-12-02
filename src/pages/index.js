@@ -19,7 +19,6 @@ const IndexPage = ({ data }) => {
   return(
     <Layout
       headerTitle={frontmatter.headerTitle}>
-      <SEO title={frontmatter.title} />
       <main id="main-content">
         <Hero heroCallout={frontmatter.heroCallout} />
         <Cards cardsContent={frontmatter.highlightCards} />
@@ -110,5 +109,7 @@ export const indexQuery = graphql`
     }
   }
 `
+
+export const Head = ({ data }) => <SEO title={data.markdownRemark.frontmatter.title} />;
 
 export default IndexPage;

@@ -13,7 +13,6 @@ const BlogPost = ({ data }) => {
   const { frontmatter, html } = markdownRemark;
   return (
     <Layout>
-      <SEO title={frontmatter.title} />
       <div className="usa-layout-docs usa-section">
         <div className="grid-container">
           <div className="grid-row grid-gap">
@@ -53,5 +52,7 @@ export const pageQuery = graphql`
     }
   }
 `;
+
+export const Head = ({ data }) => <SEO title={data.markdownRemark.frontmatter.title} />;
 
 export default BlogPost;

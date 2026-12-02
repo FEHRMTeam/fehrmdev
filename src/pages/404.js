@@ -5,7 +5,6 @@ import SEO from '../components/seo';
 
 const NotFoundPage = () => (
   <Layout>
-    <SEO title="404: Not found" />
     <div className="usa-layout-docs usa-section">
       <div className="grid-container">
         <div className="grid-row grid-gap">
@@ -18,5 +17,7 @@ const NotFoundPage = () => (
     </div>
   </Layout>
 );
+
+export const Head = () => <SEO title="404: Not found" />;
 
 export default NotFoundPage;
