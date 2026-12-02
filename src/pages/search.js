@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { graphql } from 'gatsby';
 
 import Layout from '../components/layout';
+import SEO from '../components/seo';
 
 const SearchPage = ({ data, location }) => {
   const { access_key, affiliate } = data.site.siteMetadata.searchgov;
@@ -127,5 +128,7 @@ export const pageQuery = graphql`
     }
   }
 `;
+
+export const Head = () => <SEO title="Search Results" />;
 
 export default SearchPage;
