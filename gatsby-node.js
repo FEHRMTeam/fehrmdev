@@ -41,6 +41,7 @@ exports.createSchemaCustomization = ({ actions }) => {
     type MarkdownRemarkFrontmatter {
       surveyLink: String
       surveyId: String
+      accordionSections: Boolean
     }
   `);
 };
