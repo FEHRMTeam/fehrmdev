@@ -24,6 +24,7 @@ collections:
       - { label: 'Title', name: 'title', widget: 'string' }
       - { label: 'Sidenav', name: 'sidenav', widget: 'boolean', required: false }
       - { label: 'Parent', name: 'parent', widget: 'string', hint: 'Enter parent page name. Used to display the appropriate side navigation' }
+      - { label: 'Accordion Sections', name: 'accordionSections', widget: 'boolean', required: false, hint: 'Turn on to show marked sections as expandable accordions. In the body, put <!-- accordion --> on the line directly above each ## heading that should become an accordion; the first one starts expanded.' }
       - { label: 'Body', name: 'body', widget: 'markdown' }
 
   - name: faqs

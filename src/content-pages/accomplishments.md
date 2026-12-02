@@ -2,6 +2,7 @@
 title: Accomplishments
 sidenav: true
 parent: About
+accordionSections: true
 ---
 # Accomplishments
 
@@ -31,7 +32,8 @@ Along with federal partners, the FEHRM also:
 
 See the following additional accomplishments by year.
 
-**2026 Accomplishments**
+<!-- accordion -->
+## 2026 Accomplishments
 
 * Supported accelerated VA Federal EHR deployments by assessing joint sharing sites to resolve interoperability risks and support joint workflows, communications, access, imaging, and business-to-business operations. Processed 107 critical deployment tickets, including 55 emergency requests completed in an average of 7 days, and managed 52 Joint Sustainment and Adoption Board tickets during 14-day stabilization periods. Maintained enterprise risks and integrated scheduling to avoid deployment conflicts. Supported VA’s Pay It Forward program to carry lessons and peer support between go-lives.
 * Convened the 2026 Federal EHR Summit, a congressionally mandated event that reached a record-breaking 2,500 end users and other stakeholders through 21 sessions, five tracks, and more than 60 speakers. Added a dedicated deployment track to enhance VA and Armed Forces Retirement Home (AFRH) end-user readiness for Federal EHR transition.
@@ -45,7 +47,8 @@ See the following additional accomplishments by year.
 * Piloted a MED365/VA365 business-to-business connection to enable secure cross-agency Microsoft 365 collaboration and resource sharing.
 * Improved exposure-related care data standards by delivering 11 Systemized Nomenclature of Medicine-Clinical Terms codes to the National Library of Medicine and 24 International Classification of Diseases, 10th Revision, Clinical Modification codes to the National Center for Health Statistics.
 
-**2025 Accomplishments**
+<!-- accordion -->
+## 2025 Accomplishments
 
 * Supported VA in their pre-deployment activities of the Federal EHR.
 * Received the award for Government Team Project of the Year in Healthcare by Washington Exec, recognizing the FEHRM-led multi-agency Lovell FHCC Federal EHR Implementation Team for the highly successful Federal EHR deployment at Lovell FHCC.
@@ -60,7 +63,8 @@ See the following additional accomplishments by year.
 * Participated in joint HIE efforts to create efficiencies while maintaining access to multiple private-sector networks and frameworks, including support of the transition of CommonWell Health Alliance’s platform from Change Healthcare to ELLKAY.
 * Developed 15 video testimonials of Service members, Veterans, and leaders talking about the benefits of the Federal EHR that Federal EHR partners have used to highlight the system, including VA in their pre-deployment activities.
 
-**2024 Accomplishments**
+<!-- accordion -->
+## 2024 Accomplishments
 
 * Deployed the Federal EHR at Lovell FHCC, a historic deployment reflecting cross-agency accomplishments that can be leveraged by other healthcare organizations looking to integrate and streamline care. 
 * Collected and shared nearly 182 successes and lessons learned—most of which related to the Federal EHR deployment at Lovell FHCC—that will be leveraged for other JSS and beyond. 
@@ -73,7 +77,8 @@ See the following additional accomplishments by year.
 * Implemented a printing solution for interim sites that reduces staff processing time associated with lab orders, which saved labor hours per week and reduced turnaround time for results.
 * Ensured that military service history and Veteran status are listed in the national data standards reference that certifies EHRs known as United States Core Data for Interoperability.
 
-**2023 Accomplishments**
+<!-- accordion -->
+## 2023 Accomplishments
 
 * Convened more than 1,000 DOW, VA, and USCG clinical staff who engaged in more than 19 sessions during the Federal EHR Annual Summit, addressing opportunities for enhanced continuous learning, change management, and best practices.
 * Onboarded NOAA to the Federal EHR.
@@ -89,7 +94,8 @@ See the following additional accomplishments by year.
 * Standardized guidance on ordering and receiving lab and radiology orders and results, and the process to schedule and document the information in the Federal EHR.
 * Evaluated Patient Care Location decision-making processes and their impact to EHR deployment at multiple JSS.
 
-**2022 Accomplishments**
+<!-- accordion -->
+## 2022 Accomplishments
 
 * Monitored and integrated independent incident processes and improved database performance for the EOC to drive operational efficiencies as well as provided actionable, executive-level insight into IT production events.
 * Enhanced the joint HIE by applying data-sharing standards to improve the quality, visibility, and relevance of the data.
@@ -105,7 +111,8 @@ See the following additional accomplishments by year.
 * Deployed surveys across DOW, VA, and USCG. 
 * Completed the assessment plan for evaluating the Federal EHR.
 
-**2021 Accomplishments**
+<!-- accordion -->
+## 2021 Accomplishments
 
 * Created the Interoperability Strategy Supporting Plan, compiling DOW and VA initiatives that support Interoperability Modernization Strategy objectives, providing a framework for the Departments’ approach to interoperability initiatives, and improving how medical data is exchanged and used.
 * Convened more than 500 DOW, VA, and USCG clinical staff; community providers; and other leading clinical experts for the Federal EHR Annual Summit to assess the Federal EHR. 
@@ -119,7 +126,8 @@ See the following additional accomplishments by year.
 * Supported EHR deployments and created deployment map dashboards to show DOW, VA, and USCG deployment data in real time. 
 * Conducted an end-to-end assessment at Lovell FHCC to gather current-state clinical and business process workflows.
 
-**2019/2020 Accomplishments**
+<!-- accordion -->
+## 2019/2020 Accomplishments
 
 * Established the FEHRM, finalized its charter, and selected permanent leadership—while operationalizing the FEHRM's mission to deliver common capabilities that enhance healthcare and enable federal partners to implement a single, common Federal EHR. 
 * Deployed the joint HIE, allowing clinicians to quickly and securely access patient electronic health information, enhancing clinical decision making.

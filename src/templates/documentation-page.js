@@ -4,6 +4,7 @@ import { graphql } from 'gatsby';
 import Layout from '../components/layout';
 import SEO from '../components/seo';
 import Sidenav from '../components/sidenav';
+import AccordionSections from '../components/accordion-sections';
 
 /*
   This template is for a single page that does not have a date associated with it. For example, an about page.
@@ -30,10 +31,17 @@ const DocumentationPage = ({ data }) => {
                 content={currPageSideNav(frontmatter.parent)}
                 currentPage={frontmatter.title} />}
 
-            <main id="main-content"
-              className={"usa-layout-docs__main desktop:grid-col-9 usa-prose " + (frontmatter.title === "Leadership" ? "profile-images" : "")}
-              dangerouslySetInnerHTML={{ __html: html }}>
-            </main>
+            {frontmatter.accordionSections ? (
+              <main id="main-content"
+                className={"usa-layout-docs__main desktop:grid-col-9 " + (frontmatter.title === "Leadership" ? "profile-images" : "")}>
+                <AccordionSections html={html} />
+              </main>
+            ) : (
+              <main id="main-content"
+                className={"usa-layout-docs__main desktop:grid-col-9 usa-prose " + (frontmatter.title === "Leadership" ? "profile-images" : "")}
+                dangerouslySetInnerHTML={{ __html: html }}>
+              </main>
+            )}
           </div>
         </div>
       </div>
@@ -54,6 +62,7 @@ export const pageQuery = graphql`
         title
         sidenav
         parent
+        accordionSections
       }
     }
     headerContent: markdownRemark(
