@@ -23,7 +23,6 @@ const CardPage = ({ data }) => {
     return (
       <Layout
         headerTitle={headerContent.frontmatter.headerTitle}>
-        <SEO title={frontmatter.title} />
         <div className="usa-layout-docs usa-section">
           <div className="grid-container">
             <div className="grid-row grid-gap">
@@ -109,4 +108,6 @@ const CardPage = ({ data }) => {
     }
   `;
   
+  export const Head = ({ data }) => <SEO title={data.pageContent.frontmatter.title} />;
+
   export default CardPage;
