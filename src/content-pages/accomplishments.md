@@ -6,29 +6,31 @@ accordionSections: true
 ---
 # Accomplishments
 
-![Federal EHR Growth by the Numbers](../images/growth-by-the-numbers-2026-sm-graphic.png)
+![2019-2026 Federal EHR Growth by the Numbers](../images/growth-by-the-numbers-12-2026-sm-graphic.png)
 
-Since its beginning, the Federal Electronic Health Record Modernization (FEHRM) office continues to build partnerships and expand Federal Electronic Health Record (EHR) capabilities that support national and departmental healthcare priorities, including supporting Digital First, patient-centered efforts, tracking military toxic exposures, advancing interoperability, and enhancing the military-to-Veteran transition. Working side by side, the FEHRM, along with the Department of War (DOW), Department of Veterans Affairs (VA), and Captain James A. Lovell Federal Health Care Center (Lovell FHCC) deployed the Federal EHR at Lovell FHCC. The multi-agency Lovell FHCC Federal EHR Implementation Team received the [WashingtonExec 2024 Pinnacle Award for Government Team Project of the Year in Healthcare](https://www.linkedin.com/feed/update/urn:li:activity:7265478514148003841/) in recognition of this landmark collaboration. The success of this first-of-its-kind deployment reflects many cross-agency accomplishments that can be leveraged by others looking to integrate and streamline care, transforming healthcare on an even broader scale.
+Since its beginning, the Federal Electronic Health Record Modernization (FEHRM) office continues to transform the federal electronic healthcare system from a shared technology platform into a unified enterprise—resulting in seamless patient care for Service members, Veterans, and other beneficiaries.
 
-Along with federal partners, the FEHRM also:
+As of today, there are now more than 236,800 Department of War (DOW), Department of Veterans Affairs (VA), Department of Homeland Security’s U.S. Coast Guard (USCG), and Department of Commerce’s National Oceanic and Atmospheric Administration (NOAA) Federal EHR users, including doctors, nurses, and other healthcare providers, at 138 parent military treatment facilities (including 3,628 locations), 19 VA medical centers (including 107 associated clinics and 165 remote services), 118 USCG sites and afloat cutters, and seven NOAA sites. More than 9 million unique patients are currently in the Federal EHR system. In 2019, there were only 11,000 end users at 18 MTFs.
 
-* As of today, there are now more than 236,800 DOW, VA, USCG, and NOAA Federal EHR users, including doctors, nurses, and other healthcare providers, at 138 parent military treatment facilities (including 3,628 locations), 19 VA medical centers (including 107 associated clinics and 165 remote services), 118 USCG sites and afloat cutters, and seven NOAA sites. More than 9 million unique patients are currently in the Federal EHR system. In 2019, there were only 11,000 end users at 18 MTFs.
-* Adjudicated 12,406+ configuration changes through joint governance to optimize the Federal EHR.
-* Hosted four record-breaking Federal EHR Annual Summits, growing from 500+ to 1,750+ end-user attendees and collecting a total of 300+ actionable items from 6,050+ end users to enhance the Federal EHR.
-* Expanded the number of Federal EHR sites that can exchange immunization data through the Centers for Disease Control and Prevention’s (CDC) Immunization Gateway to benefit patients and providers.
-* Increased data exchange with U.S. hospitals from 14% to more than 90% via the joint health information exchange (HIE).
-* Deployed Longitudinal Natural Language Processing to improve the ability of clinical staff to find targeted data, decreasing workflow time dramatically.
-* Enabled 29 Health Data Intelligence (HDI) registries with 299 measures to better inform decision making in healthcare.
-* Managed risks, issues, and opportunities and lessons learned to enhance deployments, including collecting 395 lessons learned to provide a roadmap for future Federal EHR site deployments and troubleshooting, especially at joint sharing sites (JSS).
-* Executed an integrated master schedule to coordinate Federal EHR deployment activities across Departments.
-* Analyzed 179 JSS supported by 190 resource-sharing agreements offering 3,436 shared services nationwide.
-* Created 15 Federal EHR video testimonials of Service members, Veterans, and leaders talking about the benefits of the Federal EHR. 
-* Added 50 new terms related to military toxic exposure for clinicians to use worldwide, enhancing exposure-related care and research.
-* Provided 1,900+ reports requested by end users on issues like bed inventory, COVID-19 biosurveillance, and more.
+Along with federal partners, the FEHRM:
+
+* Adjudicated 15,313+ configuration changes through joint governance to optimize the Federal EHR, with standardized intake templates for new requirements providing an expedited pathway for qualifying lower-risk changes.
+* Hosted five record-breaking Federal EHR Annual Summits, growing from 500+ to 2,500+ end-user attendees and collecting hundreds of actionable items from 8,500+ end users to enhance the Federal EHR.
+* Expanded to 19 states with Federal EHR sites that can exchange immunization data through the Centers for Disease Control and Prevention’s (CDC) Immunization Gateway to benefit patients and providers.
+* Increased data exchange with U.S. hospitals from 14% to more than 95% via the joint health information exchange (HIE).
+* Deployed and expanded Longitudinal Natural Language Processing to improve the ability of clinical staff to find targeted data, decreasing workflow time dramatically.
+* Connected to the Trusted Exchange Framework and Common Agreement (TEFCA) via the Oracle Health Information Network (OHIN), allowing the system to align with the latest nationwide framework championed by the Office of the National Coordinator for Health Information Technology (ONC) for secure, standardized health information exchange.
+* Enabled 29 Health Data Intelligence (HDI) registries with 347 measures to better inform decision making in healthcare.
+* Managed risks, issues, and opportunities and lessons learned to enhance deployments and sustainment, including collecting 400+ lessons learned to provide a roadmap for future Federal EHR site deployments and troubleshooting, especially at joint sharing sites.
+* Designed, implemented, and managed an integrated master schedule to coordinate Federal EHR deployment activities across Departments.
+* Unified and assessed more than 175 joint sharing sites supported by 190 resource-sharing agreements offering 3,436 shared services nationwide to identify disparate operational environments and interoperability gaps, mitigate deployment risks, and prevent loss of interoperability in complex shared spaces.
+* Identified more than 502 dual users to ensure required training and necessary provisioning actions were taken ahead of Federal EHR go-lives.
+* Created 15 Federal EHR video testimonials of Service members, Veterans, and leaders talking about the benefits of the Federal EHR.
+* Added 84 new terms related to military toxic exposure for clinicians to use worldwide, enhancing exposure-related care and research.
+* Governed 4,387 data and analytics requests and published 2,238 products through the Analytics Governance Board and its seven supporting committees.
 * Served as lead integrator for the migration of the Federal EHR to the Oracle Cloud Infrastructure, leading to enhanced performance, security, stability, and innovation of the federal government’s healthcare solutions.
-* Made 606 catalog updates to streamline change management processes.
-* Streamlined the software development lifecycle for 505 content developers. 
-* Formed a diverse workforce of 150 military, civilian, and contractor personnel to support the FEHRM mission.
+* Completed 1,103 Joint Sustainment and Adoption Board catalog changes, expanding pre-vetted decision pathways and accelerating lower-risk changes through governance.
+* Engaged with 18 federal agencies interested in joining the Federal EHR.
 
 See the following additional accomplishments by year.
 
@@ -51,7 +53,7 @@ See the following additional accomplishments by year.
 ## 2025 Accomplishments
 
 * Supported VA in their pre-deployment activities of the Federal EHR.
-* Received the award for Government Team Project of the Year in Healthcare by Washington Exec, recognizing the FEHRM-led multi-agency Lovell FHCC Federal EHR Implementation Team for the highly successful Federal EHR deployment at Lovell FHCC.
+* Received the award for Government Team Project of the Year in Healthcare by Washington Exec, recognizing the FEHRM-led multi-agency Captain James A. Lovell Federal Health Care Center (Lovell FHCC) Federal EHR Implementation Team for the highly successful Federal EHR deployment at Lovell FHCC.
 * Served as lead integrator for the migration of the Federal EHR to the Oracle Cloud Infrastructure, leading to enhanced performance, security, scalability, stability, and innovation of the federal government’s healthcare solutions.
 * Led DOW, VA, USCG, NOAA, and other Federal EHR partners to launch a new Federal EHR logo to name and brand the single, common Federal EHR together—streamlining and integrating communications—and assembled logo files, branding guidelines, and templates for partners to use. 
 * Worked with VA to release Seamless Exchange, a data reconciliation and advanced interoperability solution, to all live sites resulting in improved accuracy and efficiency of patient care. 
@@ -66,7 +68,7 @@ See the following additional accomplishments by year.
 <!-- accordion -->
 ## 2024 Accomplishments
 
-* Deployed the Federal EHR at Lovell FHCC, a historic deployment reflecting cross-agency accomplishments that can be leveraged by other healthcare organizations looking to integrate and streamline care. 
+* Deployed the Federal EHR at Lovell FHCC, a first-of-its-kind deployment reflecting many cross-agency accomplishments that can be leveraged by others looking to integrate and streamline care, transforming healthcare on an even broader scale.
 * Collected and shared nearly 182 successes and lessons learned—most of which related to the Federal EHR deployment at Lovell FHCC—that will be leveraged for other JSS and beyond. 
 * Hosted the record-breaking fourth Federal EHR Annual Summit, where more than 1,700 Federal EHR end users shared feedback on their experiences in more than 35 sessions. 
 * Delivered Federal EHR updates in response to end-user feedback, enhanced existing capabilities, introduced new interfaces, and remained current on software code. 
