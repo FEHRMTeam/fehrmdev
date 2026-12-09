@@ -13,25 +13,26 @@ heroCallout:
   callToActionBtnText: Learn more
   callToActionUrl: /about-fehrm
 highlightCards:
-  - heading: "End Users: Join the Federal EHR Summit"
-    description: Share feedback to inform Federal EHR enhancements.
+  - heading: "End Users: Summit Recordings Available"
+    description: Get session recordings and slide decks from the Federal EHR Annual Summit.
     button:
-      text: Register
-      url: https://cvent.me/ay3bl3?RefId=FederalEHRAnnualSummit
+      text: Access
+      url: https://www.fehrm.gov/federal-ehr-annual-summit/
     cardImage:
       image: images/federal-ehr-annual-summit_event-landing-page-graphic.png
       alt: Federal EHR Annual Summit
-  - heading: "Watch Now: The State of the Federal EHR"
-    description: On May 5, DOW, VA, NOAA, and FEHRM leaders discussed the latest
-      about the Federal EHR.
+  - heading: "Watch Now: Modernizing the Federal EHR"
+    description: FEHRM CTO Lance Scott discusses improving interoperability and
+      expanding the Federal EHR.
     button:
       text: Watch
-      url: https://www.dvidshub.net/video/1005847/may-2026-state-federal-electronic-health-record
+      url: https://govciomedia.com/inside-the-federal-ehr-modernization-effort/
     cardImage:
-      image: images/events02_stateoffedehr_landing-page-images_010625_v2-23.png
-      alt: The State of the Federal EHR
+      image: images/hearourleaderslandingpage_scott_20260611.png
+      alt: Headshot of FEHRM Chief Technology Officer Lance Scott
   - heading: One Trusted Health Record
-    description: See our updated mission, vision, and strategic goals driving the Federal EHR forward.
+    description: See our updated mission, vision, and strategic goals driving the
+      Federal EHR forward.
     button:
       text: Read
       url: https://www.fehrm.gov/mission
@@ -66,12 +67,7 @@ tagline:
     providers. There is <a href="/success-stories"> recognition across the board
     </a> that the Federal EHR saves providers time and enables more standard
     workflows to support enhanced clinical decision-making and patient
-    safety.</p> <p>As of today, there are more than 223,000 DOW, VA, USCG, and
-    NOAA Federal EHR users, including doctors, nurses, and other healthcare
-    providers, at 138 parent military treatment facilities (including 3,628
-    locations), 14 VA medical centers (including 75 associated clinics and 231
-    remote services), 110 USCG sites, and seven NOAA sites. More than 8.8
-    million unique patients are currently in the Federal EHR system.</p>
+    safety.</p> <p>As of today, there are now more than 236,800 DOW, VA, USCG, and NOAA Federal EHR users, including doctors, nurses, and other healthcare providers, at 138 parent military treatment facilities (including 3,628 locations), 19 VA medical centers (including 107 associated clinics and 165 remote services), 118 USCG sites and afloat cutters, and seven NOAA sites. More than 9 million unique patients are currently in the Federal EHR system.</p>
   calloutHeaderText: Got a question?
   calloutSupportText: Reach out and we will get you an answer.
   callToActionBtnText: Contact us
