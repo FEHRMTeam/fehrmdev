@@ -25,7 +25,6 @@ Along with federal partners, the FEHRM:
 * Designed, implemented, and managed an integrated master schedule to coordinate Federal EHR deployment activities across Departments.
 * Unified and assessed more than 175 joint sharing sites supported by 190 resource-sharing agreements offering 3,436 shared services nationwide to identify disparate operational environments and interoperability gaps, mitigate deployment risks, and prevent loss of interoperability in complex shared spaces.
 * Identified more than 502 dual users to ensure required training and necessary provisioning actions were taken ahead of Federal EHR go-lives.
-* Created 15 Federal EHR video testimonials of Service members, Veterans, and leaders talking about the benefits of the Federal EHR.
 * Added 84 new terms related to military toxic exposure for clinicians to use worldwide, enhancing exposure-related care and research.
 * Governed 4,387 data and analytics requests and published 2,238 products through the Analytics Governance Board and its seven supporting committees.
 * Served as lead integrator for the migration of the Federal EHR to the Oracle Cloud Infrastructure, leading to enhanced performance, security, stability, and innovation of the federal government’s healthcare solutions.
