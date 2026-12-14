@@ -5,7 +5,10 @@ import React, { useEffect, useRef, useState } from 'react';
 
   In the markdown, wrap the image in a link to the image file itself:
 
-    [![Alt text](../images/example.png)](../images/example.png)
+    [![Alt text](../images/example.png "Modal title")](../images/example.png)
+
+  The modal heading uses the image's title (the quoted text after the file name). Without a
+  title, it falls back to the alt text.
 
   Clicking the image opens it in a modal. Without JavaScript, on small screens, or when the
   link is opened in a new tab (ctrl/cmd/middle-click), the link just opens the image file,
@@ -52,7 +55,11 @@ const ImageModal = ({ containerRef, content }) => {
 
       event.preventDefault();
       triggerRef.current = match.link;
-      setImage({ src: match.link.href, alt: match.img.alt });
+      setImage({
+        src: match.link.href,
+        alt: match.img.alt,
+        title: match.img.title || match.img.alt || 'Image',
+      });
     };
 
     container.addEventListener('click', handleClick);
@@ -95,7 +102,7 @@ const ImageModal = ({ containerRef, content }) => {
       <div className="image-modal__content">
         <div className="image-modal__header">
           <p id="image-modal-title" className="image-modal__title">
-            {image && image.alt ? image.alt : 'Image'}
+            {image ? image.title : 'Image'}
           </p>
           <button
             type="button"
