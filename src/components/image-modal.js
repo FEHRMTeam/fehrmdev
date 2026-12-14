@@ -89,17 +89,24 @@ const ImageModal = ({ containerRef, content }) => {
     <dialog
       ref={dialogRef}
       className="image-modal"
-      aria-label={image ? image.alt : 'Image'}
+      aria-labelledby="image-modal-title"
       onClose={handleClose}
       onClick={handleDialogClick}>
       <div className="image-modal__content">
-        <button
-          type="button"
-          className="usa-button image-modal__close"
-          onClick={close}>
-          Close
-        </button>
-        {image && <img src={image.src} alt={image.alt} />}
+        <div className="image-modal__header">
+          <p id="image-modal-title" className="image-modal__title">
+            {image && image.alt ? image.alt : 'Image'}
+          </p>
+          <button
+            type="button"
+            className="usa-button image-modal__close"
+            onClick={close}>
+            Close
+          </button>
+        </div>
+        <div className="image-modal__body">
+          {image && <img src={image.src} alt={image.alt} />}
+        </div>
       </div>
     </dialog>
   );
