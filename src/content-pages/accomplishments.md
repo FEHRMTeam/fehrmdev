@@ -6,7 +6,7 @@ accordionSections: true
 ---
 # Accomplishments
 
-[![2019-2026 Federal EHR Growth by the Numbers](../images/growth-by-the-numbers-12-2026-sm-graphic.png "2019-2026 Federal EHR Growth by the Numbers")](../images/growth-by-the-numbers-12-2026-sm-graphic-large.png)
+[![2019-2026 Federal EHR Growth by the Numbers](../images/growth-by-the-numbers-12-15-2026-graphic.png "2019-2026 Federal EHR Growth by the Numbers")](../images/growth-by-the-numbers-12-15-2026-graphic-large.png)
 
 Since its beginning, the Federal Electronic Health Record Modernization (FEHRM) office continues to transform the federal electronic healthcare system from a shared technology platform into a unified enterprise—resulting in seamless patient care for Service members, Veterans, and other beneficiaries.
 
