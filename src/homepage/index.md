@@ -13,20 +13,19 @@ heroCallout:
   callToActionBtnText: Learn more
   callToActionUrl: /about-fehrm
 highlightCards:
-  - heading: "End Users: Summit Recordings Available"
-    description: Get session recordings and slide decks from the Federal EHR Annual Summit.
+  - heading: Reflecting on 2026
+    description: Review the FEHRM’s 2026 accomplishments.
     button:
-      text: Access
-      url: https://www.fehrm.gov/federal-ehr-annual-summit/
+      text: Read
+      url: https://www.fehrm.gov/accomplishments
     cardImage:
-      image: images/federal-ehr-annual-summit_event-landing-page-graphic.png
-      alt: Federal EHR Annual Summit
-  - heading: "Watch Now: Modernizing the Federal EHR"
-    description: FEHRM CTO Lance Scott discusses improving interoperability and
-      expanding the Federal EHR.
+      image: images/2026.jpg
+      alt: "2026"
+  - heading: "Watch Now: Transforming HealthCare"
+    description: FEHRM CTO Lance Scott discusses Federal EHR growth.
     button:
       text: Watch
-      url: https://govciomedia.com/inside-the-federal-ehr-modernization-effort/
+      url: https://www.youtube.com/@ExecutiveMosaic/shorts
     cardImage:
       image: images/hearourleaderslandingpage_scott_20260611.png
       alt: Headshot of FEHRM Chief Technology Officer Lance Scott
